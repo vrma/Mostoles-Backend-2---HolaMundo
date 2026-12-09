@@ -10,8 +10,10 @@ public class HolaMundoSinJava25 {
 	 * que busca la JVM (Maquina Virtual de Java) para lanzar nuestra
 	 * aplicacion. */
 	
+
 	public static void main(String[] args) {
 		System.out.println("Hola Mundo, a la antigua, sin Java 25");
 	}
 	
+
 }
