@@ -1,6 +1,6 @@
 package com.example;
 
-public class HolaMundoSinJava25 {
+public class HolaMundoConJava25 {
 	
 	/**
 	 * Comentario escrito en formato JavaDoc:
@@ -11,9 +11,8 @@ public class HolaMundoSinJava25 {
 	 * aplicacion. */
 	
 
-	public static void main(String[] args) {
-		System.out.println("Hola Mundo, a la antigua, sin Java 25");
+	void main() {
+		IO.println("Hola Mundo desde Java 25");
 	}
-	
 
 }
